@@ -84,7 +84,7 @@ public class Main {
         OrderList sortingList = new OrderList();
         long currentTime;
         currentTime = System.currentTimeMillis();
-        
+
         Order sortOrder1 = new Order(601, "Berat", 5, 3, currentTime - 300000);
         Order sortOrder2 = new Order(602, "Efe", 4, 4, currentTime - 1200000);
         Order sortOrder3 = new Order(603, "Sevval", 3, 1, currentTime - 600000);
@@ -102,6 +102,55 @@ public class Main {
         sortingList.printList();
 
 
+        System.out.println("\nIntegrated Restaurant Management System");
+        RestaurantSystem restaurantSystem = new RestaurantSystem();
+        long systemTime;
+        systemTime = System.currentTimeMillis();
+        Order systemOrder1 = new Order(701, "Berat", 1, 4, systemTime - 300000);
+        Order systemOrder2 = new Order(702, "Efe", 2, 1, systemTime - 1200000);
+        Order systemOrder3 = new Order(703, "Sevval", 3, 2, systemTime - 600000);
+        Order systemOrder4 = new Order(704, "Hasan", 4, 5, systemTime - 1800000);
+        Order systemOrder5 = new Order(705, "Yasar", 5, 3, systemTime - 900000);
+        Order systemOrder6 = new Order(706, "Nur", 6, 4, systemTime - 2400000);
+        Order systemOrder7 = new Order(707, "Recep", 7, 6, systemTime - 420000);
+        Order systemOrder8 = new Order(708, "Irem", 8, 1, systemTime - 1500000);
+        Order systemOrder9 = new Order(709, "Ceren", 9, 2, systemTime - 720000);
+        Order systemOrder10 = new Order(710, "Harun", 10, 5, systemTime - 2100000);
+        restaurantSystem.addOrder(systemOrder1);
+        restaurantSystem.addOrder(systemOrder2);
+        restaurantSystem.addOrder(systemOrder3);
+        restaurantSystem.addOrder(systemOrder4);
+        restaurantSystem.addOrder(systemOrder5);
+        restaurantSystem.addOrder(systemOrder6);
+        restaurantSystem.addOrder(systemOrder7);
+        restaurantSystem.addOrder(systemOrder8);
+        restaurantSystem.addOrder(systemOrder9);
+        restaurantSystem.addOrder(systemOrder10);
+        FoodRequest systemRequest1 = new FoodRequest(701, 4, System.currentTimeMillis());
+        FoodRequest systemRequest2 = new FoodRequest(704, 5, System.currentTimeMillis());
+        FoodRequest systemRequest3 = new FoodRequest(706, 4, System.currentTimeMillis());
+        FoodRequest systemRequest4 = new FoodRequest(708, 1, System.currentTimeMillis());
+        FoodRequest systemRequest5 = new FoodRequest(710, 5, System.currentTimeMillis());
+        restaurantSystem.addFoodRequest(systemRequest1);
+        restaurantSystem.addFoodRequest(systemRequest2);
+        restaurantSystem.addFoodRequest(systemRequest3);
+        restaurantSystem.addFoodRequest(systemRequest4);
+        restaurantSystem.addFoodRequest(systemRequest5);
+        CompletedOrderRecord systemRecord1 = new CompletedOrderRecord(699, "Ahmet", systemTime);
+        CompletedOrderRecord systemRecord2 = new CompletedOrderRecord(700, "Zeynep", systemTime);
+        restaurantSystem.addCompletedOrder(systemRecord1);
+        restaurantSystem.addCompletedOrder(systemRecord2);
+        System.out.println("\nInitial Restaurant System State");
+        restaurantSystem.printSystemState();
+        System.out.println("\nProcessing 4 Food Requests");
+        restaurantSystem.processFoodRequest();
+        restaurantSystem.processFoodRequest();
+        restaurantSystem.processFoodRequest();
+        restaurantSystem.processFoodRequest();
+        System.out.println("\nFinal Restaurant System State");
+        restaurantSystem.printSystemState();
+        restaurantSystem.sortOrderByWaitingTime();
+        
     }
 }
     
