@@ -24,6 +24,7 @@ public class Main {
         orderList.printList();
 
 
+
         System.out.println("\nTask 2 - Food Preparation Queue");
         FoodQueue foodQueue = new FoodQueue();
 
@@ -53,6 +54,30 @@ public class Main {
         System.out.println("\nRemaining Food Queue");
         foodQueue.printQueue();
         System.out.println(foodQueue.size());
+
+
+        System.out.println("\nTask 3 - Completed Order Stack");
+        CompletedOrderStack completedOrderStack= new CompletedOrderStack();
+        
+        CompletedOrderRecord record1 = new CompletedOrderRecord(501,"Berat",System.currentTimeMillis());
+        CompletedOrderRecord record2 = new CompletedOrderRecord(502,"Efe",System.currentTimeMillis());
+        CompletedOrderRecord record3 = new CompletedOrderRecord(503,"Sevval",System.currentTimeMillis());
+        CompletedOrderRecord record4 = new CompletedOrderRecord(504,"Hasan",System.currentTimeMillis());
+        CompletedOrderRecord record5 = new CompletedOrderRecord(505,"Yasar",System.currentTimeMillis());
+        completedOrderStack.push(record1);
+        completedOrderStack.push(record2);
+        completedOrderStack.push(record3);
+        completedOrderStack.push(record4);
+        completedOrderStack.push(record5);
+        System.out.println("\nInitial Completed Order Stack");
+        completedOrderStack.printStack();
+        System.out.println("\nRemoved Completed Orders");
+        System.out.println(completedOrderStack.pop());
+        System.out.println(completedOrderStack.pop());
+        System.out.println("\nTop Completed Order");
+        System.out.println(completedOrderStack.peek());
+        System.out.println("\nRemaining Completed Order Stack");
+        completedOrderStack.printStack();
     }
 
 
