@@ -35,10 +35,5 @@ public class Order { //keeps order information
     public String toString() {
         return "OrderId: " + orderId + ", Customer Name: " + customerName + ", Table number: " + tableNumber + ", Items: " + itemCount + ", Order Time: " +orderTime ;
     }
-
-
-
-
-
-
+    
 }
