@@ -22,7 +22,39 @@ public class Main {
         System.out.println(orderList.findOrder(503));
         System.out.println("\nFinal Order List");
         orderList.printList();
+
+
+        System.out.println("\nTask 2 - Food Preparation Queue");
+        FoodQueue foodQueue = new FoodQueue();
+
+        FoodRequest request1 = new FoodRequest(501, 5, System.currentTimeMillis());
+        FoodRequest request2 = new FoodRequest(502, 3, System.currentTimeMillis());
+        FoodRequest request3 = new FoodRequest(503, 2, System.currentTimeMillis());
+        FoodRequest request4 = new FoodRequest(504, 6, System.currentTimeMillis());
+        FoodRequest request5 = new FoodRequest(505, 3, System.currentTimeMillis());
+        FoodRequest request6 = new FoodRequest(506, 1, System.currentTimeMillis());
+        FoodRequest request7 = new FoodRequest(507, 4, System.currentTimeMillis());
+        FoodRequest request8 = new FoodRequest(508, 2, System.currentTimeMillis());
+        foodQueue.enqueue(request1);
+        foodQueue.enqueue(request2);
+        foodQueue.enqueue(request3);
+        foodQueue.enqueue(request4);
+        foodQueue.enqueue(request5);
+        foodQueue.enqueue(request6);
+        foodQueue.enqueue(request7);
+        foodQueue.enqueue(request8);
+        System.out.println("\nInitial Food Queue");
+        foodQueue.printQueue();
+        System.out.println(foodQueue.size());
+        System.out.println("\nProcessed Food Requests");
+        System.out.println(foodQueue.dequeue());
+        System.out.println(foodQueue.dequeue());
+        System.out.println(foodQueue.dequeue());
+        System.out.println("\nRemaining Food Queue");
+        foodQueue.printQueue();
+        System.out.println(foodQueue.size());
     }
+
 
 }
     
