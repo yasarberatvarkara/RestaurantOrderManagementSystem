@@ -78,8 +78,30 @@ public class Main {
         System.out.println(completedOrderStack.peek());
         System.out.println("\nRemaining Completed Order Stack");
         completedOrderStack.printStack();
+
+
+        System.out.println("\nTask 4 - Bubble Sort by Waiting Time");
+        OrderList sortingList = new OrderList();
+        long currentTime;
+        currentTime = System.currentTimeMillis();
+        
+        Order sortOrder1 = new Order(601, "Berat", 5, 3, currentTime - 300000);
+        Order sortOrder2 = new Order(602, "Efe", 4, 4, currentTime - 1200000);
+        Order sortOrder3 = new Order(603, "Sevval", 3, 1, currentTime - 600000);
+        Order sortOrder4 = new Order(604, "Hasan", 2, 3, currentTime - 1800000);
+        Order sortOrder5 = new Order(605, "Yasar", 1, 2, currentTime - 900000);
+        sortingList.addOrder(sortOrder1);
+        sortingList.addOrder(sortOrder2);
+        sortingList.addOrder(sortOrder3);
+        sortingList.addOrder(sortOrder4);
+        sortingList.addOrder(sortOrder5);
+        System.out.println("\nBefore Sorting");
+        sortingList.printList();
+        sortingList.sortByWaitingTime();
+        System.out.println("\nAfter Sorting");
+        sortingList.printList();
+
+
     }
-
-
 }
     

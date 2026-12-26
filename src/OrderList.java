@@ -68,5 +68,26 @@ public class OrderList {
             current=current.next;
         }
     }
-
+    public void sortByWaitingTime(){
+        if (head==null || head.next==null){
+            return;
+        }
+        boolean swapped;
+        do{
+            swapped=false;
+            Node current;
+            current=head;
+            while(current.next !=null){
+                if (current.data.getOrderTime() >current.next.data.getOrderTime()){
+                    Order temp;
+                    temp=current.data;
+                    current.data=current.next.data;
+                    current.next.data=temp;
+                    swapped=true;
+                }
+                current=current.next;
+            }
+        }
+        while (swapped);
+    }
 }
