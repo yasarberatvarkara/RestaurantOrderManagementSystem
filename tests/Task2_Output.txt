@@ -1,0 +1,26 @@
+Task 2 - Food Preparation Queue
+
+Initial Food Queue
+OrderId: 501, Food Request Count: 5, Request Time: 1798388636655
+OrderId: 502, Food Request Count: 3, Request Time: 1798388636655
+OrderId: 503, Food Request Count: 2, Request Time: 1798388636655
+OrderId: 504, Food Request Count: 6, Request Time: 1798388636655
+OrderId: 505, Food Request Count: 3, Request Time: 1798388636655
+OrderId: 506, Food Request Count: 1, Request Time: 1798388636655
+OrderId: 507, Food Request Count: 4, Request Time: 1798388636655
+OrderId: 508, Food Request Count: 2, Request Time: 1798388636655
+8
+
+Processed Food Requests
+OrderId: 501, Food Request Count: 5, Request Time: 1798388636655
+OrderId: 502, Food Request Count: 3, Request Time: 1798388636655
+OrderId: 503, Food Request Count: 2, Request Time: 1798388636655
+
+Remaining Food Queue
+OrderId: 504, Food Request Count: 6, Request Time: 1798388636655
+OrderId: 505, Food Request Count: 3, Request Time: 1798388636655
+OrderId: 506, Food Request Count: 1, Request Time: 1798388636655
+OrderId: 507, Food Request Count: 4, Request Time: 1798388636655
+OrderId: 508, Food Request Count: 2, Request Time: 1798388636655
+5
+

@@ -1,0 +1,20 @@
+Task 1 - Order List
+
+Initial Order List
+OrderId: 501, Customer Name: Berat, Table number: 5, Items: 3, Order Time: 1798388636653
+OrderId: 502, Customer Name: Efe, Table number: 4, Items: 4, Order Time: 1798388636653
+OrderId: 503, Customer Name: Sevval, Table number: 3, Items: 1, Order Time: 1798388636653
+OrderId: 504, Customer Name: Hasan, Table number: 2, Items: 3, Order Time: 1798388636653
+OrderId: 505, Customer Name: Yasar, Table number: 1, Items: 2, Order Time: 1798388636653
+
+Removing Order Id:502
+
+Search Result for Id:503
+OrderId: 503, Customer Name: Sevval, Table number: 3, Items: 1, Order Time: 1798388636653
+
+Final Order List
+OrderId: 501, Customer Name: Berat, Table number: 5, Items: 3, Order Time: 1798388636653
+OrderId: 503, Customer Name: Sevval, Table number: 3, Items: 1, Order Time: 1798388636653
+OrderId: 504, Customer Name: Hasan, Table number: 2, Items: 3, Order Time: 1798388636653
+OrderId: 505, Customer Name: Yasar, Table number: 1, Items: 2, Order Time: 1798388636653
+

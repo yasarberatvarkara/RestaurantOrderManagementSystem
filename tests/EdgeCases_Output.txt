@@ -1,0 +1,22 @@
+EDGE CASE TESTS
+Empty Order List Test
+null
+Empty Food Queue Test
+null
+0
+Empty Completed Order Stack  Test
+null
+null
+Empty Restaurant System Test
+Food queue is empty.
+RESTAURANT STATISTICS DASHBOARD
+Active Orders: 0
+Pending Food Requests: 0
+Completed Orders: 0
+Total Food Items: 0
+Average Waiting Time: 0.0 minutes
+Longest Waiting Customer: None
+Maximum Waiting Time: 0.0 minutes
+
+LATE ORDER WARNING SYSTEM
+Total Late Orders: 0

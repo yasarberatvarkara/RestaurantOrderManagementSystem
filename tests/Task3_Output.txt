@@ -1,0 +1,21 @@
+Task 3 - Completed Order Stack
+
+Initial Completed Order Stack
+OrderId: 505, Customer Name: Yasar, Completion Time: 1798388636657
+OrderId: 504, Customer Name: Hasan, Completion Time: 1798388636657
+OrderId: 503, Customer Name: Sevval, Completion Time: 1798388636657
+OrderId: 502, Customer Name: Efe, Completion Time: 1798388636657
+OrderId: 501, Customer Name: Berat, Completion Time: 1798388636657
+
+Removed Completed Orders
+OrderId: 505, Customer Name: Yasar, Completion Time: 1798388636657
+OrderId: 504, Customer Name: Hasan, Completion Time: 1798388636657
+
+Top Completed Order
+OrderId: 503, Customer Name: Sevval, Completion Time: 1798388636657
+
+Remaining Completed Order Stack
+OrderId: 503, Customer Name: Sevval, Completion Time: 1798388636657
+OrderId: 502, Customer Name: Efe, Completion Time: 1798388636657
+OrderId: 501, Customer Name: Berat, Completion Time: 1798388636657
+

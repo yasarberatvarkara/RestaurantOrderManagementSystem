@@ -1,0 +1,99 @@
+Task 4 - Bubble Sort by Waiting Time
+
+Before Sorting
+OrderId: 601, Customer Name: Berat, Table number: 5, Items: 3, Order Time: 1798388336658
+OrderId: 602, Customer Name: Efe, Table number: 4, Items: 4, Order Time: 1798387436658
+OrderId: 603, Customer Name: Sevval, Table number: 3, Items: 1, Order Time: 1798388036658
+OrderId: 604, Customer Name: Hasan, Table number: 2, Items: 3, Order Time: 1798386836658
+OrderId: 605, Customer Name: Yasar, Table number: 1, Items: 2, Order Time: 1798387736658
+
+After Sorting
+OrderId: 604, Customer Name: Hasan, Table number: 2, Items: 3, Order Time: 1798386836658
+OrderId: 602, Customer Name: Efe, Table number: 4, Items: 4, Order Time: 1798387436658
+OrderId: 605, Customer Name: Yasar, Table number: 1, Items: 2, Order Time: 1798387736658
+OrderId: 603, Customer Name: Sevval, Table number: 3, Items: 1, Order Time: 1798388036658
+OrderId: 601, Customer Name: Berat, Table number: 5, Items: 3, Order Time: 1798388336658
+
+Integrated Restaurant Management System
+
+Initial Restaurant System State
+
+Active Orders
+OrderId: 701, Customer Name: Berat, Table number: 1, Items: 4, Order Time: 1798388336659
+OrderId: 702, Customer Name: Efe, Table number: 2, Items: 1, Order Time: 1798387436659
+OrderId: 703, Customer Name: Sevval, Table number: 3, Items: 2, Order Time: 1798388036659
+OrderId: 704, Customer Name: Hasan, Table number: 4, Items: 5, Order Time: 1798386836659
+OrderId: 705, Customer Name: Yasar, Table number: 5, Items: 3, Order Time: 1798387736659
+OrderId: 706, Customer Name: Nur, Table number: 6, Items: 4, Order Time: 1798386236659
+OrderId: 707, Customer Name: Recep, Table number: 7, Items: 6, Order Time: 1798388216659
+OrderId: 708, Customer Name: Irem, Table number: 8, Items: 1, Order Time: 1798387136659
+OrderId: 709, Customer Name: Ceren, Table number: 9, Items: 2, Order Time: 1798387916659
+OrderId: 710, Customer Name: Harun, Table number: 10, Items: 5, Order Time: 1798386536659
+
+Food Preparation Queue
+OrderId: 701, Food Request Count: 4, Request Time: 1798388636660
+OrderId: 704, Food Request Count: 5, Request Time: 1798388636660
+OrderId: 706, Food Request Count: 4, Request Time: 1798388636660
+OrderId: 708, Food Request Count: 1, Request Time: 1798388636660
+OrderId: 710, Food Request Count: 5, Request Time: 1798388636660
+
+Completed Orders
+OrderId: 700, Customer Name: Zeynep, Completion Time: 1798388636659
+OrderId: 699, Customer Name: Ahmet, Completion Time: 1798388636659
+RESTAURANT STATISTICS DASHBOARD
+Active Orders: 10
+Pending Food Requests: 5
+Completed Orders: 2
+Total Food Items: 33
+Average Waiting Time: 19.900033333333333 minutes
+Longest Waiting Customer: Nur
+Maximum Waiting Time: 40.000033333333334 minutes
+
+LATE ORDER WARNING SYSTEM
+Order ID: 704 Customer Name: Hasan Waiting Time: 30.000083333333333 minutes
+Order ID: 706 Customer Name: Nur Waiting Time: 40.000083333333336 minutes
+Order ID: 710 Customer Name: Harun Waiting Time: 35.000083333333336 minutes
+Total Late Orders: 3
+
+Processing 4 Food Requests
+
+Final Restaurant System State
+
+Active Orders
+OrderId: 701, Customer Name: Berat, Table number: 1, Items: 4, Order Time: 1798388336659
+OrderId: 702, Customer Name: Efe, Table number: 2, Items: 1, Order Time: 1798387436659
+OrderId: 703, Customer Name: Sevval, Table number: 3, Items: 2, Order Time: 1798388036659
+OrderId: 705, Customer Name: Yasar, Table number: 5, Items: 3, Order Time: 1798387736659
+OrderId: 707, Customer Name: Recep, Table number: 7, Items: 6, Order Time: 1798388216659
+OrderId: 709, Customer Name: Ceren, Table number: 9, Items: 2, Order Time: 1798387916659
+
+Food Preparation Queue
+OrderId: 701, Food Request Count: 4, Request Time: 1798388636660
+
+Completed Orders
+OrderId: 708, Customer Name: Irem, Completion Time: 1798388636664
+OrderId: 704, Customer Name: Hasan, Completion Time: 1798388636664
+OrderId: 710, Customer Name: Harun, Completion Time: 1798388636664
+OrderId: 706, Customer Name: Nur, Completion Time: 1798388636664
+OrderId: 700, Customer Name: Zeynep, Completion Time: 1798388636659
+OrderId: 699, Customer Name: Ahmet, Completion Time: 1798388636659
+
+Active Orders Sorted by Waiting Time
+OrderId: 702, Customer Name: Efe, Table number: 2, Items: 1, Order Time: 1798387436659
+OrderId: 705, Customer Name: Yasar, Table number: 5, Items: 3, Order Time: 1798387736659
+OrderId: 709, Customer Name: Ceren, Table number: 9, Items: 2, Order Time: 1798387916659
+OrderId: 703, Customer Name: Sevval, Table number: 3, Items: 2, Order Time: 1798388036659
+OrderId: 707, Customer Name: Recep, Table number: 7, Items: 6, Order Time: 1798388216659
+OrderId: 701, Customer Name: Berat, Table number: 1, Items: 4, Order Time: 1798388336659
+RESTAURANT STATISTICS DASHBOARD
+Active Orders: 6
+Pending Food Requests: 1
+Completed Orders: 6
+Total Food Items: 18
+Average Waiting Time: 11.5001 minutes
+Longest Waiting Customer: Efe
+Maximum Waiting Time: 20.0001 minutes
+
+LATE ORDER WARNING SYSTEM
+Total Late Orders: 0
+
