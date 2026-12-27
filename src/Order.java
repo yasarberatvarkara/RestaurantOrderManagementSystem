@@ -1,4 +1,5 @@
-public class Order { //keeps order information
+//Keeps order information
+public class Order { 
 
     private int orderId;
     private String customerName;
@@ -31,9 +32,9 @@ public class Order { //keeps order information
         return orderTime;
     }
     
+    //Return readable order information
     @Override
     public String toString() {
         return "OrderId: " + orderId + ", Customer Name: " + customerName + ", Table number: " + tableNumber + ", Items: " + itemCount + ", Order Time: " +orderTime ;
-    }
-    
+    } 
 }

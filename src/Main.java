@@ -1,6 +1,14 @@
 public class Main {
     public static void main(String[] args){
+        testTask1();
+        testTask2();
+        testTask3();
+        testTask4(); 
+        testEdgeCases();     
 
+    }
+    public static void testTask1(){
+        System.out.println("Task 1 - Order List");
         OrderList orderList = new OrderList();
 
         Order order1 = new Order(501, "Berat", 5, 3,System.currentTimeMillis());
@@ -22,9 +30,8 @@ public class Main {
         System.out.println(orderList.findOrder(503));
         System.out.println("\nFinal Order List");
         orderList.printList();
-
-
-
+    }
+    public static void testTask2(){
         System.out.println("\nTask 2 - Food Preparation Queue");
         FoodQueue foodQueue = new FoodQueue();
 
@@ -55,8 +62,9 @@ public class Main {
         foodQueue.printQueue();
         System.out.println(foodQueue.size());
 
-
-        System.out.println("\nTask 3 - Completed Order Stack");
+    }
+    public static void testTask3(){
+         System.out.println("\nTask 3 - Completed Order Stack");
         CompletedOrderStack completedOrderStack= new CompletedOrderStack();
         
         CompletedOrderRecord record1 = new CompletedOrderRecord(501,"Berat",System.currentTimeMillis());
@@ -79,8 +87,9 @@ public class Main {
         System.out.println("\nRemaining Completed Order Stack");
         completedOrderStack.printStack();
 
-
-        System.out.println("\nTask 4 - Bubble Sort by Waiting Time");
+    }
+    public static void testTask4(){
+         System.out.println("\nTask 4 - Bubble Sort by Waiting Time");
         OrderList sortingList = new OrderList();
         long currentTime;
         currentTime = System.currentTimeMillis();
@@ -162,6 +171,27 @@ public class Main {
         System.out.println("Duplicate Food Request Test");
         restaurantSystem.addFoodRequest(systemRequest1);
 
+    }
+    public static void testEdgeCases(){
+        System.out.println("EDGE CASE TESTS");
+        OrderList emptyList = new OrderList();
+        FoodQueue emptyQueue = new FoodQueue();
+        CompletedOrderStack emptyStack = new CompletedOrderStack();
+        RestaurantSystem emptySystem = new RestaurantSystem();
+        System.out.println("Empty Order List Test");
+        emptyList.removeOrder(999);
+        System.out.println(emptyList.findOrder(999));
+        emptyList.sortByWaitingTime();
+        System.out.println("Empty Food Queue Test");
+        System.out.println(emptyQueue.dequeue());
+        System.out.println(emptyQueue.size());
+        System.out.println("Empty Completed Order Stack  Test");
+        System.out.println(emptyStack.pop());
+        System.out.println(emptyStack.peek());
+        System.out.println("Empty Restaurant System Test");
+        emptySystem.processFoodRequest();
+        emptySystem.printStatistics();
+        emptySystem.printLateOrders();
     }
 }
     

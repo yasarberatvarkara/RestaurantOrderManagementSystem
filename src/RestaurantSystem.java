@@ -105,7 +105,7 @@ public class RestaurantSystem {
             long waitingTime;
             waitingTime=currentTime - current.data.getOrderTime();
             totalWaitingTime += waitingTime;
-            if (waitingTime > maxWaitingTime){
+            if (waitingTime > maxWaitingTime || activeOrderCount ==1){
                 maxWaitingTime = waitingTime;
                 longestWaitingCustomer = current.data.getCustomerName();
             }
