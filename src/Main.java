@@ -142,6 +142,8 @@ public class Main {
         restaurantSystem.addCompletedOrder(systemRecord2);
         System.out.println("\nInitial Restaurant System State");
         restaurantSystem.printSystemState();
+        restaurantSystem.printStatistics();
+        restaurantSystem.printLateOrders();
         System.out.println("\nProcessing 4 Food Requests");
         restaurantSystem.processFoodRequest();
         restaurantSystem.processFoodRequest();
@@ -150,7 +152,16 @@ public class Main {
         System.out.println("\nFinal Restaurant System State");
         restaurantSystem.printSystemState();
         restaurantSystem.sortOrderByWaitingTime();
-        
+        restaurantSystem.printStatistics();
+        restaurantSystem.printLateOrders();
+        System.out.println("\nDuplicate Order ID Test");
+        restaurantSystem.addOrder(systemOrder1);
+        System.out.println("\nInvalid Food Request Test");
+        FoodRequest invalidRequest = new FoodRequest(999, 2, systemTime);
+        restaurantSystem.addFoodRequest(invalidRequest);
+        System.out.println("Duplicate Food Request Test");
+        restaurantSystem.addFoodRequest(systemRequest1);
+
     }
 }
     
