@@ -11,8 +11,8 @@ public class CompletedOrderStack {
     public Node top;
     public void push(CompletedOrderRecord record){
         Node newNode = new Node(record);
-        newNode.next=top;
-        top=newNode;
+        newNode.next=top;  //new node link to top node
+        top=newNode;    //new node bring to top of the stack
     }
     public CompletedOrderRecord pop(){
         if (top==null){
@@ -20,7 +20,7 @@ public class CompletedOrderStack {
         }
         CompletedOrderRecord removedRecord;
         removedRecord=top.data;
-        top=top.next;
+        top=top.next;      
         return removedRecord;
     }
     public CompletedOrderRecord peek(){
@@ -28,7 +28,7 @@ public class CompletedOrderStack {
             return null;
         }
         else{
-            return top.data;
+            return top.data;   // return without top record remove
         }
     }
     public void printStack(){

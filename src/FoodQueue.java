@@ -19,7 +19,7 @@ public class FoodQueue {
             rear=newNode;
         }
         else{
-            rear.next=newNode;
+            rear.next=newNode;   //new node link last node, update rear
             rear=newNode;
         }
         size++;
@@ -31,10 +31,10 @@ public class FoodQueue {
 
         FoodRequest removedRequest;
         removedRequest=front.data;
-        front=front.next;
+        front=front.next;      //first request remove and front update to next node
 
         if (front==null){
-            rear=null;
+            rear=null;    // if queue is empty, equals to null 
         }
         size--;
         return removedRequest;

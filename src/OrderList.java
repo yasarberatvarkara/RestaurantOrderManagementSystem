@@ -14,7 +14,7 @@ public class OrderList {
     public void addOrder(Order o) {
         Node newNode = new Node(o);
 
-        if (head==null){
+        if (head==null){      //if list is empty head and tail be equal to new node
             head=newNode;
             tail=newNode;
 
@@ -38,7 +38,7 @@ public class OrderList {
     Node current=head;
     while (current.next!=null){
         if (current.next.data.getOrderId()==id){
-            if(current.next==tail){
+            if(current.next==tail){   //last node delete, tail updates
                 tail=current;
             }
             current.next=current.next.next;
@@ -78,7 +78,7 @@ public class OrderList {
             Node current;
             current=head;
             while(current.next !=null){
-                if (current.data.getOrderTime() >current.next.data.getOrderTime()){
+                if (current.data.getOrderTime() >current.next.data.getOrderTime()){ 
                     Order temp;
                     temp=current.data;
                     current.data=current.next.data;
@@ -88,6 +88,6 @@ public class OrderList {
                 current=current.next;
             }
         }
-        while (swapped);
+        while (swapped); // any swapped end the orders
     }
 }

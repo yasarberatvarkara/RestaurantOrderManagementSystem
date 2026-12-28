@@ -45,11 +45,11 @@ public class RestaurantSystem {
         }
         FoodQueue.Node current = foodQueue.front ;
         FoodRequest priorityRequest = null ;
-        long earliestTime = Long.MAX_VALUE ;
+        long earliestTime = Long.MAX_VALUE ;  //find the most old order, so value is max long
         while (current != null){
             Order order;
             order = orderList.findOrder(current.data.orderId) ;
-            if (order !=null && order.getOrderTime() < earliestTime){
+            if (order !=null && order.getOrderTime() < earliestTime){  // find the priviously created order and give the priority
                 earliestTime = order.getOrderTime();
                 priorityRequest = current.data;
             }
@@ -60,7 +60,7 @@ public class RestaurantSystem {
             return;
         }
         int queueSize;
-        queueSize = foodQueue.size();
+        queueSize = foodQueue.size();  //queue size changeble in loop so keep the begining 
 
         for (int i =0 ; i<queueSize ; i++){
             FoodRequest request;
@@ -72,7 +72,7 @@ public class RestaurantSystem {
         Order processOrder ;
         processOrder = orderList.findOrder(priorityRequest.orderId);
         CompletedOrderRecord record = new CompletedOrderRecord(processOrder.getOrderId(),processOrder.getCustomerName(),System.currentTimeMillis()) ;
-        addCompletedOrder(record);
+        addCompletedOrder(record);  
         orderList.removeOrder(processOrder.getOrderId());
     }   
     public void printSystemState(){
@@ -132,7 +132,7 @@ public class RestaurantSystem {
     }
     public void printLateOrders(){
         long currentTime = System.currentTimeMillis();
-        long lateOrderLimit = 1800000;
+        long lateOrderLimit = 1800000; // 30 minutes is boundary 
         int lateOrderCount = 0;
         OrderList.Node current = orderList.head;
         System.out.println("\nLATE ORDER WARNING SYSTEM");
