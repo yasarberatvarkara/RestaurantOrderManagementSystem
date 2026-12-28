@@ -1,18 +1,43 @@
-## Getting Started
+# Restaurant Order Management System
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+This project was developed for the CENG201 Data Structures course using Java.
 
-## Folder Structure
+The system manages active orders, food preparation requests and completed orders.
 
-The workspace contains two folders by default, where:
+## Data Structures
 
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
+- Linked List: Stores active orders.
+- Queue: Stores food preparation requests.
+- Stack: Stores completed order records.
 
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
+## Sorting Algorithm
 
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
+Bubble Sort is used to sort active orders by waiting time.
 
-## Dependency Management
+## Additional Features
 
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+- Restaurant Statistics Dashboard
+- Late Order Warning System
+- Duplicate Order Control
+- Invalid Food Request Control
+
+## How to Run
+
+Compile the Java files:
+
+```bash
+javac -d bin src/*.java
+```
+
+Run the program:
+
+```bash
+java -cp bin Main
+```
+
+## Author
+
+Yaşar Berat Varkara  
+University of Turkish Aeronautical Association  
+Department of Software Engineering  
+CENG201 - Data Structures
